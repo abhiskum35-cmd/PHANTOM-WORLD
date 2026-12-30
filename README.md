@@ -4,7 +4,8 @@ A static multi-page browser game hub. Upload all files in this folder to the roo
 
 ## Pages
 - `index.html` — Home
-- `games.html` — Tic Tac Toe, Snake, Memory Vault, Reaction Rush
+- `games.html` — Game library
+- `ttt.html`, `snake.html`, `memory.html`, `reaction.html` — individual game pages
 - `ludo.html` — 2–4 player classic-style Ludo
 - `profile.html`, `leaderboard.html`, `friends.html`, `store.html`, `settings.html`
 
@@ -22,3 +23,5 @@ A static multi-page browser game hub. Upload all files in this folder to the roo
 - Friends and Online Multiplayer are placeholders marked Coming Soon.
 - Audio playback requires a user gesture on many mobile browsers.
 - Ludo implements a classic-style local ruleset, not the Ludo King source code, branding, or online services.
+
+Each game page has its own procedural soundtrack and sound effects. Browser autoplay restrictions mean audio begins after the first tap/click; use the music controls on the game page.
